@@ -274,9 +274,7 @@ const getAddCompositePkScriptDtos = ddlProvider => collection => {
 
 	const { fullTableName } = getCollectionNames(collection);
 
-	return newPrimaryKeys
-		.map(_ => getCompositePrimaryKeys({ ...collection, ...collection?.role }, true)[0])
-		.filter(Boolean)
+	return getCompositePrimaryKeys({ ...collection, ...collection?.role }, true)
 		.map(keyData => {
 			const statementDto = ddlProvider.addPKConstraint(
 				fullTableName,
