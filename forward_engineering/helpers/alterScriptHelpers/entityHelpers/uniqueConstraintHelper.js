@@ -98,9 +98,7 @@ const getAddCompositeUKScriptDtos = ddlProvider => collection => {
 
 	const { fullTableName } = getCollectionNames(collection);
 
-	return newUniqueConstraints
-		.map(_ => getCompositeUniqueKeys({ ...collection, ...collection?.role }, true)[0])
-		.filter(Boolean)
+	return getCompositeUniqueKeys({ ...collection, ...collection?.role }, true)
 		.map(keyData => {
 			const statementDto = ddlProvider.addUniqueConstraint(
 				fullTableName,
