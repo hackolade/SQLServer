@@ -694,52 +694,62 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Partition name",
 						"propertyKeyword": "partitionName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Order",
 						"propertyKeyword": "order",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["ASC", "DESC"]
 					},
 					{
 						"propertyName": "Statistics no recompute",
 						"propertyKeyword": "staticticsNorecompute",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Statistics incremental",
 						"propertyKeyword": "statisticsIncremental",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Ignore duplicate",
 						"propertyKeyword": "ignoreDuplicate",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Allow row locks",
 						"propertyKeyword": "allowRowLocks",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Allow page locks",
 						"propertyKeyword": "allowPageLocks",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Padded",
 						"propertyKeyword": "isPadded",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Fill factor",
 						"propertyKeyword": "fillFactor",
+						"enableForReference": true,
 						"propertyType": "numeric",
 						"valueType": "number",
 						"allowNegative": false,
@@ -749,16 +759,19 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Optimize for sequential key",
 						"propertyKeyword": "isOptimizedForSequentialKey",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Clustered",
 						"propertyKeyword": "clustered",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Data compression",
 						"propertyKeyword": "dataCompression",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["NONE", "ROW", "PAGE", "COLUMNSTORE", "COLUMNSTORE_ARCHIVE"]
 					}
@@ -893,52 +906,62 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Partition name",
 						"propertyKeyword": "partitionName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Order",
 						"propertyKeyword": "order",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["ASC", "DESC"]
 					},
 					{
 						"propertyName": "Statistics no recompute",
 						"propertyKeyword": "staticticsNorecompute",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Statistics incremental",
 						"propertyKeyword": "statisticsIncremental",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Ignore duplicate",
 						"propertyKeyword": "ignoreDuplicate",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Allow row locks",
 						"propertyKeyword": "allowRowLocks",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Allow page locks",
 						"propertyKeyword": "allowPageLocks",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Padded",
 						"propertyKeyword": "isPadded",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Fill factor",
 						"propertyKeyword": "fillFactor",
+						"enableForReference": true,
 						"propertyType": "numeric",
 						"valueType": "number",
 						"allowNegative": false,
@@ -948,16 +971,19 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Optimize for sequential key",
 						"propertyKeyword": "isOptimizedForSequentialKey",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Clustered",
 						"propertyKeyword": "clustered",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Data compression",
 						"propertyKeyword": "dataCompression",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["NONE", "ROW", "PAGE", "COLUMNSTORE", "COLUMNSTORE_ARCHIVE"]
 					}
@@ -1442,52 +1468,62 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Partition name",
 						"propertyKeyword": "partitionName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Order",
 						"propertyKeyword": "order",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["ASC", "DESC"]
 					},
 					{
 						"propertyName": "Statistics no recompute",
 						"propertyKeyword": "staticticsNorecompute",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Statistics incremental",
 						"propertyKeyword": "statisticsIncremental",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Ignore duplicate",
 						"propertyKeyword": "ignoreDuplicate",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Allow row locks",
 						"propertyKeyword": "allowRowLocks",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Allow page locks",
 						"propertyKeyword": "allowPageLocks",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Padded",
 						"propertyKeyword": "isPadded",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Fill factor",
 						"propertyKeyword": "fillFactor",
+						"enableForReference": true,
 						"propertyType": "numeric",
 						"valueType": "number",
 						"allowNegative": false,
@@ -1497,16 +1533,19 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Optimize for sequential key",
 						"propertyKeyword": "isOptimizedForSequentialKey",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Clustered",
 						"propertyKeyword": "clustered",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Data compression",
 						"propertyKeyword": "dataCompression",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["NONE", "ROW", "PAGE", "COLUMNSTORE", "COLUMNSTORE_ARCHIVE"]
 					}
@@ -1641,52 +1680,62 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Partition name",
 						"propertyKeyword": "partitionName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Order",
 						"propertyKeyword": "order",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["ASC", "DESC"]
 					},
 					{
 						"propertyName": "Statistics no recompute",
 						"propertyKeyword": "staticticsNorecompute",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Statistics incremental",
 						"propertyKeyword": "statisticsIncremental",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Ignore duplicate",
 						"propertyKeyword": "ignoreDuplicate",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Allow row locks",
 						"propertyKeyword": "allowRowLocks",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Allow page locks",
 						"propertyKeyword": "allowPageLocks",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Padded",
 						"propertyKeyword": "isPadded",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Fill factor",
 						"propertyKeyword": "fillFactor",
+						"enableForReference": true,
 						"propertyType": "numeric",
 						"valueType": "number",
 						"allowNegative": false,
@@ -1696,16 +1745,19 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Optimize for sequential key",
 						"propertyKeyword": "isOptimizedForSequentialKey",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Clustered",
 						"propertyKeyword": "clustered",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Data compression",
 						"propertyKeyword": "dataCompression",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["NONE", "ROW", "PAGE", "COLUMNSTORE", "COLUMNSTORE_ARCHIVE"]
 					}
@@ -2141,52 +2193,62 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Partition name",
 						"propertyKeyword": "partitionName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Order",
 						"propertyKeyword": "order",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["ASC", "DESC"]
 					},
 					{
 						"propertyName": "Statistics no recompute",
 						"propertyKeyword": "staticticsNorecompute",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Statistics incremental",
 						"propertyKeyword": "statisticsIncremental",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Ignore duplicate",
 						"propertyKeyword": "ignoreDuplicate",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Allow row locks",
 						"propertyKeyword": "allowRowLocks",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Allow page locks",
 						"propertyKeyword": "allowPageLocks",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Padded",
 						"propertyKeyword": "isPadded",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Fill factor",
 						"propertyKeyword": "fillFactor",
+						"enableForReference": true,
 						"propertyType": "numeric",
 						"valueType": "number",
 						"allowNegative": false,
@@ -2196,16 +2258,19 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Optimize for sequential key",
 						"propertyKeyword": "isOptimizedForSequentialKey",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Clustered",
 						"propertyKeyword": "clustered",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Data compression",
 						"propertyKeyword": "dataCompression",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["NONE", "ROW", "PAGE", "COLUMNSTORE", "COLUMNSTORE_ARCHIVE"]
 					}
@@ -2340,52 +2405,62 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Partition name",
 						"propertyKeyword": "partitionName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Order",
 						"propertyKeyword": "order",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["ASC", "DESC"]
 					},
 					{
 						"propertyName": "Statistics no recompute",
 						"propertyKeyword": "staticticsNorecompute",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Statistics incremental",
 						"propertyKeyword": "statisticsIncremental",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Ignore duplicate",
 						"propertyKeyword": "ignoreDuplicate",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Allow row locks",
 						"propertyKeyword": "allowRowLocks",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Allow page locks",
 						"propertyKeyword": "allowPageLocks",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Padded",
 						"propertyKeyword": "isPadded",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Fill factor",
 						"propertyKeyword": "fillFactor",
+						"enableForReference": true,
 						"propertyType": "numeric",
 						"valueType": "number",
 						"allowNegative": false,
@@ -2395,16 +2470,19 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Optimize for sequential key",
 						"propertyKeyword": "isOptimizedForSequentialKey",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Clustered",
 						"propertyKeyword": "clustered",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Data compression",
 						"propertyKeyword": "dataCompression",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["NONE", "ROW", "PAGE", "COLUMNSTORE", "COLUMNSTORE_ARCHIVE"]
 					}
@@ -2807,52 +2885,62 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Partition name",
 						"propertyKeyword": "partitionName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Order",
 						"propertyKeyword": "order",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["ASC", "DESC"]
 					},
 					{
 						"propertyName": "Statistics no recompute",
 						"propertyKeyword": "staticticsNorecompute",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Statistics incremental",
 						"propertyKeyword": "statisticsIncremental",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Ignore duplicate",
 						"propertyKeyword": "ignoreDuplicate",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Allow row locks",
 						"propertyKeyword": "allowRowLocks",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Allow page locks",
 						"propertyKeyword": "allowPageLocks",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Padded",
 						"propertyKeyword": "isPadded",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Fill factor",
 						"propertyKeyword": "fillFactor",
+						"enableForReference": true,
 						"propertyType": "numeric",
 						"valueType": "number",
 						"allowNegative": false,
@@ -2862,16 +2950,19 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Optimize for sequential key",
 						"propertyKeyword": "isOptimizedForSequentialKey",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Clustered",
 						"propertyKeyword": "clustered",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Data compression",
 						"propertyKeyword": "dataCompression",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["NONE", "ROW", "PAGE", "COLUMNSTORE", "COLUMNSTORE_ARCHIVE"]
 					}
@@ -3006,52 +3097,62 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Partition name",
 						"propertyKeyword": "partitionName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Order",
 						"propertyKeyword": "order",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["ASC", "DESC"]
 					},
 					{
 						"propertyName": "Statistics no recompute",
 						"propertyKeyword": "staticticsNorecompute",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Statistics incremental",
 						"propertyKeyword": "statisticsIncremental",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Ignore duplicate",
 						"propertyKeyword": "ignoreDuplicate",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Allow row locks",
 						"propertyKeyword": "allowRowLocks",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Allow page locks",
 						"propertyKeyword": "allowPageLocks",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Padded",
 						"propertyKeyword": "isPadded",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Fill factor",
 						"propertyKeyword": "fillFactor",
+						"enableForReference": true,
 						"propertyType": "numeric",
 						"valueType": "number",
 						"allowNegative": false,
@@ -3061,16 +3162,19 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Optimize for sequential key",
 						"propertyKeyword": "isOptimizedForSequentialKey",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Clustered",
 						"propertyKeyword": "clustered",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Data compression",
 						"propertyKeyword": "dataCompression",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["NONE", "ROW", "PAGE", "COLUMNSTORE", "COLUMNSTORE_ARCHIVE"]
 					}
@@ -3531,52 +3635,62 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Partition name",
 						"propertyKeyword": "partitionName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Order",
 						"propertyKeyword": "order",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["ASC", "DESC"]
 					},
 					{
 						"propertyName": "Statistics no recompute",
 						"propertyKeyword": "staticticsNorecompute",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Statistics incremental",
 						"propertyKeyword": "statisticsIncremental",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Ignore duplicate",
 						"propertyKeyword": "ignoreDuplicate",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Allow row locks",
 						"propertyKeyword": "allowRowLocks",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Allow page locks",
 						"propertyKeyword": "allowPageLocks",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Padded",
 						"propertyKeyword": "isPadded",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Fill factor",
 						"propertyKeyword": "fillFactor",
+						"enableForReference": true,
 						"propertyType": "numeric",
 						"valueType": "number",
 						"allowNegative": false,
@@ -3586,16 +3700,19 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Optimize for sequential key",
 						"propertyKeyword": "isOptimizedForSequentialKey",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Clustered",
 						"propertyKeyword": "clustered",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Data compression",
 						"propertyKeyword": "dataCompression",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["NONE", "ROW", "PAGE", "COLUMNSTORE", "COLUMNSTORE_ARCHIVE"]
 					}
@@ -3730,52 +3847,62 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Partition name",
 						"propertyKeyword": "partitionName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Order",
 						"propertyKeyword": "order",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["ASC", "DESC"]
 					},
 					{
 						"propertyName": "Statistics no recompute",
 						"propertyKeyword": "staticticsNorecompute",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Statistics incremental",
 						"propertyKeyword": "statisticsIncremental",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Ignore duplicate",
 						"propertyKeyword": "ignoreDuplicate",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Allow row locks",
 						"propertyKeyword": "allowRowLocks",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Allow page locks",
 						"propertyKeyword": "allowPageLocks",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Padded",
 						"propertyKeyword": "isPadded",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Fill factor",
 						"propertyKeyword": "fillFactor",
+						"enableForReference": true,
 						"propertyType": "numeric",
 						"valueType": "number",
 						"allowNegative": false,
@@ -3785,16 +3912,19 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Optimize for sequential key",
 						"propertyKeyword": "isOptimizedForSequentialKey",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Clustered",
 						"propertyKeyword": "clustered",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Data compression",
 						"propertyKeyword": "dataCompression",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["NONE", "ROW", "PAGE", "COLUMNSTORE", "COLUMNSTORE_ARCHIVE"]
 					}
@@ -4208,52 +4338,62 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Partition name",
 						"propertyKeyword": "partitionName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Order",
 						"propertyKeyword": "order",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["ASC", "DESC"]
 					},
 					{
 						"propertyName": "Statistics no recompute",
 						"propertyKeyword": "staticticsNorecompute",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Statistics incremental",
 						"propertyKeyword": "statisticsIncremental",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Ignore duplicate",
 						"propertyKeyword": "ignoreDuplicate",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Allow row locks",
 						"propertyKeyword": "allowRowLocks",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Allow page locks",
 						"propertyKeyword": "allowPageLocks",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Padded",
 						"propertyKeyword": "isPadded",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Fill factor",
 						"propertyKeyword": "fillFactor",
+						"enableForReference": true,
 						"propertyType": "numeric",
 						"valueType": "number",
 						"allowNegative": false,
@@ -4263,16 +4403,19 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Optimize for sequential key",
 						"propertyKeyword": "isOptimizedForSequentialKey",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Clustered",
 						"propertyKeyword": "clustered",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Data compression",
 						"propertyKeyword": "dataCompression",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["NONE", "ROW", "PAGE", "COLUMNSTORE", "COLUMNSTORE_ARCHIVE"]
 					}
@@ -4407,52 +4550,62 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Partition name",
 						"propertyKeyword": "partitionName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Order",
 						"propertyKeyword": "order",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["ASC", "DESC"]
 					},
 					{
 						"propertyName": "Statistics no recompute",
 						"propertyKeyword": "staticticsNorecompute",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Statistics incremental",
 						"propertyKeyword": "statisticsIncremental",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Ignore duplicate",
 						"propertyKeyword": "ignoreDuplicate",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Allow row locks",
 						"propertyKeyword": "allowRowLocks",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Allow page locks",
 						"propertyKeyword": "allowPageLocks",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Padded",
 						"propertyKeyword": "isPadded",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Fill factor",
 						"propertyKeyword": "fillFactor",
+						"enableForReference": true,
 						"propertyType": "numeric",
 						"valueType": "number",
 						"allowNegative": false,
@@ -4462,16 +4615,19 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Optimize for sequential key",
 						"propertyKeyword": "isOptimizedForSequentialKey",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Clustered",
 						"propertyKeyword": "clustered",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Data compression",
 						"propertyKeyword": "dataCompression",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["NONE", "ROW", "PAGE", "COLUMNSTORE", "COLUMNSTORE_ARCHIVE"]
 					}
@@ -4870,52 +5026,62 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Partition name",
 						"propertyKeyword": "partitionName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Order",
 						"propertyKeyword": "order",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["ASC", "DESC"]
 					},
 					{
 						"propertyName": "Statistics no recompute",
 						"propertyKeyword": "staticticsNorecompute",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Statistics incremental",
 						"propertyKeyword": "statisticsIncremental",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Ignore duplicate",
 						"propertyKeyword": "ignoreDuplicate",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Allow row locks",
 						"propertyKeyword": "allowRowLocks",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Allow page locks",
 						"propertyKeyword": "allowPageLocks",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Padded",
 						"propertyKeyword": "isPadded",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Fill factor",
 						"propertyKeyword": "fillFactor",
+						"enableForReference": true,
 						"propertyType": "numeric",
 						"valueType": "number",
 						"allowNegative": false,
@@ -4925,16 +5091,19 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Optimize for sequential key",
 						"propertyKeyword": "isOptimizedForSequentialKey",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Clustered",
 						"propertyKeyword": "clustered",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Data compression",
 						"propertyKeyword": "dataCompression",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["NONE", "ROW", "PAGE", "COLUMNSTORE", "COLUMNSTORE_ARCHIVE"]
 					}
@@ -5069,52 +5238,62 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Constraint name",
 						"propertyKeyword": "constraintName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Partition name",
 						"propertyKeyword": "partitionName",
+						"enableForReference": true,
 						"propertyType": "text"
 					},
 					{
 						"propertyName": "Order",
 						"propertyKeyword": "order",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["ASC", "DESC"]
 					},
 					{
 						"propertyName": "Statistics no recompute",
 						"propertyKeyword": "staticticsNorecompute",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Statistics incremental",
 						"propertyKeyword": "statisticsIncremental",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Ignore duplicate",
 						"propertyKeyword": "ignoreDuplicate",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Allow row locks",
 						"propertyKeyword": "allowRowLocks",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Allow page locks",
 						"propertyKeyword": "allowPageLocks",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Padded",
 						"propertyKeyword": "isPadded",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Fill factor",
 						"propertyKeyword": "fillFactor",
+						"enableForReference": true,
 						"propertyType": "numeric",
 						"valueType": "number",
 						"allowNegative": false,
@@ -5124,16 +5303,19 @@ making sure that you maintain a proper JSON format.
 					{
 						"propertyName": "Optimize for sequential key",
 						"propertyKeyword": "isOptimizedForSequentialKey",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Clustered",
 						"propertyKeyword": "clustered",
+						"enableForReference": true,
 						"propertyType": "checkbox"
 					},
 					{
 						"propertyName": "Data compression",
 						"propertyKeyword": "dataCompression",
+						"enableForReference": true,
 						"propertyType": "select",
 						"options": ["NONE", "ROW", "PAGE", "COLUMNSTORE", "COLUMNSTORE_ARCHIVE"]
 					}
