@@ -43,8 +43,8 @@ module.exports = {
 
 	createKeyConstraint: '${constraintName}${keyType}${clustered}${columns}${options}${partition}',
 
-	createRegularPrimaryKeyConstraint: '${constraintName} PRIMARY KEY (${columnName})',
-	createRegularUniqueKeyConstraint: '${constraintName} UNIQUE (${columnName})',
+	createRegularPrimaryKeyConstraint: 'CONSTRAINT ${constraintName} PRIMARY KEY (${columnName})',
+	createRegularUniqueKeyConstraint: 'CONSTRAINT ${constraintName} UNIQUE (${columnName})',
 
 	createDefaultConstraint:
 		'ALTER TABLE ${tableName} ADD CONSTRAINT [${constraintName}] DEFAULT (${default}) FOR [${columnName}]${terminator}\n',
@@ -84,7 +84,7 @@ module.exports = {
 
 	dropNotNullConstraint: 'ALTER TABLE ${tableName} ALTER COLUMN ${columnName} ${columnType} NULL${terminator}',
 
-	addConstraint: 'ALTER TABLE ${tableName} ADD CONSTRAINT ${constraintStatement}${terminator}',
+	addConstraint: 'ALTER TABLE ${tableName} ADD ${constraintStatement}${terminator}',
 
 	alterColumn: 'ALTER COLUMN [${name}] ${type}${collation}${not_null}',
 
