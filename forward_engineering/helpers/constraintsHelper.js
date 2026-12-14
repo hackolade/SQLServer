@@ -18,7 +18,7 @@ const createPKConstraint = (templates, terminator, isParentActivated, isPKWithOp
 		};
 	}
 
-	return createKeyConstraint(templates, terminator, isParentActivated, isPKWithOptions, isAlterScript)(keyData);
+	return createKeyConstraint(templates, terminator, isParentActivated)(keyData);
 };
 
 const createUKConstraint = (templates, terminator, isParentActivated, isUKWithOptions, isAlterScript) => keyData => {
@@ -34,18 +34,18 @@ const createUKConstraint = (templates, terminator, isParentActivated, isUKWithOp
 		};
 	}
 
-	return createKeyConstraint(templates, terminator, isParentActivated, isUKWithOptions, isAlterScript)(keyData);
+	return createKeyConstraint(templates, terminator, isParentActivated)(keyData);
 };
 
-const createKeyConstraint = (templates, terminator, isParentActivated, isPKWithOptions, isAlterScript) => keyData => {
+const createKeyConstraint = (templates, terminator, isParentActivated) => keyData => {
 	const isAllColumnsDeactivated = checkAllKeysDeactivated(keyData.columns || []);
 	const columns = getKeyColumns(isAllColumnsDeactivated, isParentActivated, keyData.columns);
-	const additionalConstraintStatement = isAlterScript ? '' : 'CONSTRAINT';
+	const constraintName = keyData.name ? `CONSTRAINT [${keyData.name}] ` : '';
 
 	if (!keyDataHasOptions(keyData)) {
 		return {
 			statement: assignTemplates(templates.createKeyConstraint, {
-				constraintName: keyData.name ? `${additionalConstraintStatement}[${keyData.name}]` : '',
+				constraintName,
 				keyType: keyData.keyType,
 				clustered: '',
 				columns: '',
@@ -62,7 +62,7 @@ const createKeyConstraint = (templates, terminator, isParentActivated, isPKWithO
 
 	return {
 		statement: assignTemplates(templates.createKeyConstraint, {
-			constraintName: keyData.name ? `${additionalConstraintStatement} [${keyData.name}] ` : '',
+			constraintName,
 			keyType: keyData.keyType,
 			clustered: keyData.clustered ? ' CLUSTERED' : ' NONCLUSTERED',
 			columns,
