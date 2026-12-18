@@ -125,5 +125,19 @@
 				"to": { "mode": "uniqueidentifier" }
 			}
 		]
+	},
+	"postConvert": {
+		"modify": {
+			"field": [
+				[
+					"removeProperties",
+					{
+						"key": "mode",
+						"value": ["tinyint", "smallint", "int", "bigint"]
+					},
+					["precision"]
+				]
+			]
+		}
 	}
 }
