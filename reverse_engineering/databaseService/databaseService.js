@@ -1,6 +1,5 @@
 const { flatMap } = require('lodash');
 const fs = require('fs');
-const https = require('https');
 const sql = require('mssql');
 const { getObjectsFromDatabase, getNewConnectionClientByDb } = require('./helpers');
 const getSampleDocSize = require('../helpers/getSampleDocSize');

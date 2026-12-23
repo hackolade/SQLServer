@@ -1,5 +1,7 @@
 const fs = require('fs');
 const sql = require('mssql');
+const { UsernamePasswordCredential } = require('@azure/identity');
+const { hckFetchAzureCoreHttpClient } = require('@hackolade/fetch');
 const { getMfaAccessToken } = require('../../helpers/mfaAccessToken');
 const { getEntraOAuthConfig, resolveAuthorizeTenant } = require('../../helpers/entraOAuthConfig');
 
@@ -106,12 +108,16 @@ async function connectWithAzurePassword({ connectionInfo, userName, sslOptions, 
 			enableArithAbort: true,
 		},
 		authentication: {
-			type: 'azure-active-directory-password',
+			// The driver's 'azure-active-directory-password' type doesn't accept an HTTP client
+			type: 'token-credential',
 			options: {
-				userName: connectionInfo.userName,
-				password: connectionInfo.userPassword,
-				tenantId,
-				clientId,
+				credential: new UsernamePasswordCredential(
+					tenantId,
+					clientId,
+					connectionInfo.userName,
+					connectionInfo.userPassword,
+					{ httpClient: hckFetchAzureCoreHttpClient() },
+				),
 			},
 		},
 	});
